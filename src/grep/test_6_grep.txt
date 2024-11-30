@@ -1,0 +1,17 @@
+	Lorem ipsum dolor sit amet, consectetur pattern1 adipiscing elit.
+Vestibulum consequat, nisi at faucibus dictum, nisi elit "examplePattern".
+Randomly placed words do not include pattern1 or any match.
+PATTERN1 and pAtTeRn1, are here for case-insensitive testing.
+	Here's a line without any patterns or matches.
+Just some random words: apple, banana, cherry.
+examplePattern should be found by your grep implementation.
+Another line to test with pattern2 embedded in the middle.
+		Empty lines can test edge cases for matching:
+    
+Case-inverted TESTING with pAtTeRn2 in a different style.
+	The quick brown fox jumps over the lazy dog with Pattern1.
+examplepattern and EXAMPLEPATTERN test case sensitivity.
+	Special characters like #, @, $ are also here.
+
+i lied there'll be copyright
+//copyright shadricp 2024

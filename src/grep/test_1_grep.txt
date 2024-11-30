@@ -1,0 +1,29 @@
+// Copyrighta ne budet
+#include "grep_logic.h"
+
+#include "IO_grep.h"
+#include "s21_grep.h"
+
+int start_grep_logic(flags_grep *flag) 
+  int errorFlag = 0;
+
+  regex_t *compiledPatterns = malloc(sizeof(regex_t) * flag->pattern_count);
+  if (!compiledPatterns) {
+    fprintf(stderr, "grep: memory allocation error\n");
+    return 1;
+  }
+
+  errorFlag = compile_patterns(compiledPatterns, flag);
+  if (errorFlag) {
+    free(compiledPatterns);
+    return errorFlag;
+  }
+
+  for (int i = 0; i < flag->file_count; i++) 
+    FILE *file = fopen(flag->files[i], "r");
+    if (!file) {
+      if (!flag->s) {
+        fprintf(stderr, "grep: %s: No such file\n", flag->files[i]);
+      }
+      continue;
+    }

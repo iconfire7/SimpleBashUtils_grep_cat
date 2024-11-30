@@ -1,0 +1,6 @@
+# Number of files to generate
+NUM_FILES=5
+# Number of lines per file
+LINES_PER_FILE=100
+# List of patterns to include in the files
+PATTERNS=("pattern1" "example

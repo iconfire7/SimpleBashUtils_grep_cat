@@ -1,0 +1,21 @@
+void s21_grep_entry_point(int argc, char **argv) {
+  flags_grep flag = {0};
+  int errorFlag = 0;
+  if (argc > 1) {
+    errorFlag = parser(argc, argv, &flag);
+    if (errorFlag) {
+      errorFlag = 1;
+    }
+    if (!errorFlag) {
+      //                                           USED FOR DEBUGGING
+      // print_flags_status(&flag);
+      //                                           USED FOR DEBUGGING
+      if (start_grep_logic(&flag)) {
+        fprintf(stderr, "ERROR IN USING GREP CHECK LATER\n");
+      }
+    }
+  } else {
+    fprintf(stderr, "Usage: grep [OPTIONS]... PATTERNS [FILE]...\n");
+  }
+  free_up_memory(&flag);
+}
